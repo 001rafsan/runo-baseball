@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Baseball say and look like
 const BIG = { F: 'FAST', C: 'CURVE', H: 'HOME RUN', S: 'STRIKE' }, SUB = { F: 'ফাস্টবল', C: 'কার্ভবল', H: 'হোম রান', S: 'স্ট্রাইক' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'baseball', motif: 'dust', start: 'প্লে বল', line: 'ব্যাট হাতে ডায়মন্ড ঘুরে এসো', vars: { hot: '#e3263c', ink: '#ffffff', r: '4px', skew: '0deg', track: '.01em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffe2b0', glow: [1, 0.75, 0.4], core: [1, 0.95, 0.8] },
   key: 'baseball', tag: 'BASEBALL', top: 'PITCH · SWING', piece: 'রান',
   showcase: [['r', 'F'], ['b', 'C'], ['y', 'H'], ['g', 'S'], ['r', 'C'], ['b', 'F'], ['o', 'H'], ['g', 'F'], ['p', 'S'], ['x', 'back']],
   toss: [['r', 'F'], ['b', 'C'], ['y', 'H'], ['g', 'S'], ['o', 'F'], ['p', 'C'], ['r', 'H'], ['b', 'S']],
